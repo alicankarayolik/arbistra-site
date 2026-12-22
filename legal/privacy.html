@@ -15,7 +15,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="../assets/style.css">
+<link rel="stylesheet" href="../assets/style.css?v=4a79a331">
 </head>
 <body>
 <header class="site">
@@ -29,18 +29,18 @@
     </nav>
     <div class="nav-right">
       <a class="lang" href="../tr/legal/privacy.html" hreflang="tr" title="Türkçe">TR</a>
-      <a href="../pricing.html" class="btn btn-primary">Get started</a>
+      <a href="../signup.html" class="btn btn-primary">Request access</a>
       <button class="menu-btn" aria-label="Menu" aria-expanded="false" onclick="var m=document.getElementById('mnav');m.classList.toggle('open');this.setAttribute('aria-expanded',m.classList.contains('open'))">☰</button>
     </div>
   </div>
-  <nav class="mobile-nav" id="mnav"><a href="../features.html">Features</a><a href="../pricing.html">Pricing</a><a href="../support.html">Support</a><a href="../about.html">About</a><a href="../pricing.html">Get started →</a></nav>
+  <nav class="mobile-nav" id="mnav"><a href="../features.html">Features</a><a href="../pricing.html">Pricing</a><a href="../support.html">Support</a><a href="../about.html">About</a><a href="../signup.html">Request access →</a></nav>
 </header>
 <main>
 <section class="page-hero" style="padding-bottom:28px"><div class="wrap"><span class="eyebrow g">Legal</span><h1>Privacy Policy</h1></div></section>
 <div class="wrap legal">
   <nav class="toc" aria-label="On this page"><b>On this page</b><a href="#controller">1. Who we are and what this covers</a><a href="#data">2. Information we collect</a><a href="#amazon-data">3. Amazon Information and why we use it</a><a href="#limits">4. What we do not do with Amazon Information</a><a href="#use">5. How we use personal data and our legal bases</a><a href="#sharing">6. Service providers and disclosure</a><a href="#transfers">7. International transfers</a><a href="#retention">8. How long we keep information</a><a href="#deletion">9. Deletion</a><a href="#security">10. Security and incidents</a><a href="#rights">11. Your rights</a><a href="#children">12. Children</a><a href="#cookies">13. Cookies</a><a href="#changes">14. Changes to this Policy</a><a href="#contact">15. Contact</a></nav>
   <article class="prose">
-    <div class="meta"><span><strong>Arbistra LLC</strong></span><span>Effective date: December 22, 2026</span><span>Version 1.1</span></div>
+    <div class="meta"><span><strong>Arbistra LLC</strong></span><span>Effective date: December 22, 2026</span><span>Version 1.2</span></div>
     <p>This Privacy Policy explains how <strong>Arbistra LLC</strong> (“Arbistra”, “we”, “us”) collects, uses, stores, protects, shares and deletes information when you visit arbistra.com, contact us, or use the Arbistra application (the “Service”). It also covers information we receive from Amazon when a seller authorizes us to access their seller account (“Amazon Information”).</p>
 <div class="note"><strong>In short.</strong> We use Amazon Information only to provide the Service to the seller who authorized it. We do not sell it, use it for advertising, combine it across sellers or use it to train AI models. We do not request personal information about Amazon buyers. We delete Amazon Information within 30 days after access is revoked.</div>
 
@@ -51,6 +51,7 @@
 <h2 id="data">2. Information we collect</h2>
 <table><thead><tr><th>Category</th><th>Examples</th><th>Source</th></tr></thead><tbody>
 <tr><td>Contact and support data</td><td>Name, email address, message content and attachments</td><td>You</td></tr>
+<tr><td>Access request data</td><td>Name, business name, email address, marketplaces, number of SKUs, optional message, language</td><td>You, through the request form</td></tr>
 <tr><td>Account data</td><td>Name, business name, email, phone if provided, language, user roles, password (stored only in hashed form)</td><td>You or your account administrator</td></tr>
 <tr><td>Billing data</td><td>Billing name and address, tax ID, invoices, payment status. Full card numbers are held only by the payment provider.</td><td>You, payment provider</td></tr>
 <tr><td>Amazon Information</td><td>See section 3</td><td>Amazon, only with your authorization</td></tr>
@@ -89,7 +90,7 @@
 <table><thead><tr><th>Purpose</th><th>Data</th><th>Legal basis</th></tr></thead><tbody>
 <tr><td>Create and run accounts, provide features and support</td><td>Account, contact, entered data</td><td>Contract, or our legitimate interest in serving the business you work for</td></tr>
 <tr><td>Payments, invoices, tax and accounting</td><td>Billing data</td><td>Contract; legal obligation</td></tr>
-<tr><td>Answer questions from people without an account</td><td>Contact data</td><td>Steps before a contract; legitimate interest in replying</td></tr>
+<tr><td>Handle access requests and answer questions from people without an account</td><td>Access request and contact data</td><td>Steps before a contract; legitimate interest in replying</td></tr>
 <tr><td>Security, abuse prevention, error correction</td><td>Technical and security data</td><td>Legitimate interest in a safe service; legal obligation</td></tr>
 <tr><td>Service, security and billing notices</td><td>Account data</td><td>Contract; legitimate interest</td></tr>
 <tr><td>Product news by email</td><td>Email address</td><td>Consent, which you can withdraw at any time</td></tr>
@@ -102,7 +103,7 @@
 <table><thead><tr><th>Provider</th><th>Purpose</th><th>Receives Amazon Information?</th></tr></thead><tbody>
 <tr><td>Hetzner Online GmbH (Germany)</td><td>Cloud servers and encrypted backups for the application, under a data processing agreement</td><td><strong>Yes</strong>, as our data processor</td></tr>
 <tr><td>Google LLC (USA)</td><td>Email mailbox for support; fonts on the public website</td><td>No</td></tr>
-<tr><td>Cloudflare, Inc. (USA)</td><td>DNS, security and delivery of the public website</td><td>No</td></tr>
+<tr><td>Cloudflare, Inc. (USA)</td><td>DNS, security and delivery of the public website; storage of access requests</td><td>No</td></tr>
 <tr><td>GitHub, Inc. (USA)</td><td>Hosting of the public website</td><td>No</td></tr>
 <tr><td>Payment provider</td><td>Subscription payments. The provider is named at checkout and will be listed here before the first payment is taken.</td><td>No</td></tr>
 </tbody></table>
@@ -119,6 +120,7 @@
 <tr><td>Encrypted backups</td><td>Overwritten on a rolling basis within 30 days</td></tr>
 <tr><td>Account data and data you enter</td><td>While the Account is active and up to 90 days after closure</td></tr>
 <tr><td>Billing records</td><td>As long as tax and accounting law requires, generally up to 7 years</td></tr>
+<tr><td>Access requests</td><td>Up to 24 months after the request; deleted earlier if you ask</td></tr>
 <tr><td>Contact and support messages</td><td>Up to 24 months after the last message</td></tr>
 <tr><td>Security logs (without buyer personal information)</td><td>12 months, or longer where needed to investigate a specific incident</td></tr>
 <tr><td>Marketing consent records</td><td>Until you withdraw consent, plus the time needed to prove compliance</td></tr>
