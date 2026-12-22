@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Request access — Arbistra</title>
+<meta name="description" content="Request access to Arbistra, automation software for professional Amazon sellers. No payment and no password needed.">
+<link rel="canonical" href="https://arbistra.com/signup.html">
+<meta property="og:title" content="Request access — Arbistra">
+<meta property="og:description" content="Request access to Arbistra, automation software for professional Amazon sellers. No payment and no password needed.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://arbistra.com/signup.html">
+<meta name="theme-color" content="#0b1020">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/style.css?v=4a79a331">
+</head>
+<body>
+<header class="site">
+  <div class="wrap nav">
+    <a href="index.html" class="logo" aria-label="Arbistra"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M6.5 27.5 16 4.5l9.5 23" fill="none" stroke="#0B1B2B" stroke-width="4.4" stroke-linecap="round" stroke-linejoin="round"/><path d="M5.2 22.6 23.6 14.2" stroke="#19C37D" stroke-width="4.2" stroke-linecap="round"/></svg><span class="wordmark">arbistra</span></a>
+    <nav class="nav-links" aria-label="Main">
+      <a href="features.html">Features</a>
+        <a href="pricing.html">Pricing</a>
+        <a href="support.html">Support</a>
+        <a href="about.html">About</a>
+    </nav>
+    <div class="nav-right">
+      <a class="lang" href="tr/signup.html" hreflang="tr" title="Türkçe">TR</a>
+      <a href="signup.html" class="btn btn-primary">Request access</a>
+      <button class="menu-btn" aria-label="Menu" aria-expanded="false" onclick="var m=document.getElementById('mnav');m.classList.toggle('open');this.setAttribute('aria-expanded',m.classList.contains('open'))">☰</button>
+    </div>
+  </div>
+  <nav class="mobile-nav" id="mnav"><a href="features.html">Features</a><a href="pricing.html">Pricing</a><a href="support.html">Support</a><a href="about.html">About</a><a href="signup.html">Request access →</a></nav>
+</header>
+<main>
+<section class="page-hero"><div class="wrap"><span class="eyebrow g">Request access</span><h1>Tell us about your store</h1><p class="lead">We review each request and reply by email within one business day. No payment is taken at this step.</p></div></section>
+<section style="padding-top:0">
+  <div class="wrap signup">
+    <div class="card">
+      <form id="access" novalidate data-lang="en" data-sending="Sending…">
+        <div class="f2">
+          <div class="fld"><label for="f-name">Full name</label><input id="f-name" name="name" autocomplete="name" maxlength="100" required></div>
+          <div class="fld"><label for="f-company">Business name</label><input id="f-company" name="company" autocomplete="organization" maxlength="150" required></div>
+        </div>
+        <div class="fld"><label for="f-email">Work email</label><input id="f-email" name="email" type="email" autocomplete="email" maxlength="200" required></div>
+        <fieldset class="fld" data-f="markets"><legend>Amazon marketplaces you sell in</legend><div class="chks"><label class="chk"><input type="checkbox" name="markets" value="US"> United States</label><label class="chk"><input type="checkbox" name="markets" value="CA"> Canada</label><label class="chk"><input type="checkbox" name="markets" value="UK"> United Kingdom</label><label class="chk"><input type="checkbox" name="markets" value="DE"> Germany</label><label class="chk"><input type="checkbox" name="markets" value="OTHER"> Other</label></div></fieldset>
+        <div class="fld"><label for="f-skus">Number of SKUs</label><select id="f-skus" name="skus" required><option value="">Select a range</option><option value="1-100">1–100</option><option value="101-1000">101–1000</option><option value="1001-10000">1001–10000</option><option value="10000+">10000+</option></select></div>
+        <div class="fld"><label for="f-message">Anything we should know? (optional)</label><textarea id="f-message" name="message" rows="4" maxlength="1000" aria-describedby="f-hint"></textarea><small id="f-hint">Please do not include passwords or information about your buyers.</small></div>
+        <div class="hp" aria-hidden="true"><label for="f-website">Website</label><input id="f-website" name="website" tabindex="-1" autocomplete="off"></div>
+        <p class="fine">We use these details only to handle your request, as described in our <a href="legal/privacy.html">Privacy Policy</a>.</p>
+        <p class="ferr" id="e-fields" role="alert" hidden>Please check the marked fields.</p>
+        <p class="ferr" id="e-send" role="alert" hidden>Your request could not be sent. Please try again, or email us at <a href="mailto:arbistrallc@gmail.com" class="link">arbistrallc@gmail.com</a></p>
+        <button class="btn btn-primary" type="submit">Send request</button>
+        <noscript><p class="ferr">This form needs JavaScript. You can also email us at <a href="mailto:arbistrallc@gmail.com" class="link">arbistrallc@gmail.com</a></p></noscript>
+      </form>
+      <div id="access-ok" tabindex="-1" hidden><span class="tag t-ok">✓</span><h2>Request received</h2><p>Thank you. We will reply to your email address within one business day.</p></div>
+    </div>
+    <aside>
+      <h2>What happens next</h2><ol><li>We review your request and reply by email.</li><li>We confirm that your account can be activated.</li><li>You choose whether to subscribe for $44.90 USD per month.</li><li>You connect your store on Amazon’s own authorization page.</li></ol>
+      <h2>We never ask for</h2><p>Your Amazon password, access keys or one-time codes, by email or in this form.</p>
+    </aside>
+  </div>
+</section>
+<script>
+(function(){
+  var f=document.getElementById('access'),b=f.querySelector('button'),label=b.textContent,
+      ef=document.getElementById('e-fields'),es=document.getElementById('e-send');
+  function mark(names){
+    ['name','company','email','skus'].forEach(function(n){f.elements[n].setAttribute('aria-invalid',names.indexOf(n)>-1)});
+    f.querySelector('[data-f=markets]').classList.toggle('bad',names.indexOf('markets')>-1);
+    ef.hidden=!names.length;
+    if(names.length){var x=names[0]==='markets'?f.querySelector('[name=markets]'):f.elements[names[0]];x.focus()}
+  }
+  f.addEventListener('submit',function(e){
+    e.preventDefault();es.hidden=true;
+    var d={lang:f.dataset.lang,markets:[].map.call(f.querySelectorAll('[name=markets]:checked'),function(x){return x.value})},bad=[];
+    ['name','company','email','skus','message','website'].forEach(function(n){d[n]=f.elements[n].value.trim()});
+    if(!d.name)bad.push('name');if(!d.company)bad.push('company');
+    if(!d.email||!f.elements.email.validity.valid)bad.push('email');
+    if(!d.markets.length)bad.push('markets');if(!d.skus)bad.push('skus');
+    mark(bad);if(bad.length)return;
+    b.disabled=true;b.textContent=f.dataset.sending;
+    fetch('/api/access-request',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(d)})
+      .then(function(r){return r.json().then(function(j){
+        if(r.ok&&j.ok){f.hidden=true;var o=document.getElementById('access-ok');o.hidden=false;o.focus();return}
+        if(j.fields){mark(j.fields);return}
+        throw 0;
+      })})
+      .catch(function(){es.hidden=false})
+      .then(function(){b.disabled=false;b.textContent=label});
+  });
+})();
+</script>
+
+</main>
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <div class="on-dark"><a href="index.html" class="logo" aria-label="Arbistra"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M6.5 27.5 16 4.5l9.5 23" fill="none" stroke="#FFFFFF" stroke-width="4.4" stroke-linecap="round" stroke-linejoin="round"/><path d="M5.2 22.6 23.6 14.2" stroke="#19C37D" stroke-width="4.2" stroke-linecap="round"/></svg><span class="wordmark">arbistra</span></a></div>
+        <p class="foot-tag">See the spread.</p>
+        <p style="margin-top:8px">Listing, repricing, order management, inventory and profit reporting for Amazon sellers — in one dashboard.</p>
+        <address class="foot-company"><strong>Arbistra LLC</strong><br>30 N Gould St #55887<br>Sheridan, WY 82801, USA<br><a href="mailto:arbistrallc@gmail.com">arbistrallc@gmail.com</a></address>
+      </div>
+      <div><h4>Product</h4><a href="features.html#listing">Product Listing</a><a href="features.html#pricing">Automated Repricer</a><a href="features.html#orders">Order Management</a><a href="features.html#health">Account Health</a><a href="features.html#reports">Profit Reports</a><a href="pricing.html">Pricing</a></div>
+      <div><h4>Company</h4><a href="about.html">About</a><a href="support.html">Support & FAQ</a><a href="support.html#contact">Contact</a><a href="features.html#security">Security</a></div>
+      <div><h4>Legal</h4><a href="legal/terms.html">Terms of Service</a><a href="legal/privacy.html">Privacy Policy</a><a href="legal/security.html">Data Security</a><a href="legal/refund.html">Refund & Cancellation</a><a href="legal/cookies.html">Cookie Policy</a></div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 Arbistra LLC. All rights reserved.</span>
+      <p>Arbistra is an independent software provider and is not affiliated with, endorsed or sponsored by Amazon. Amazon and all related marks are trademarks of Amazon.com, Inc. or its affiliates.</p>
+    </div>
+  </div>
+</footer>
+</body>
+</html>
