@@ -207,7 +207,7 @@ details a{color:var(--green-d);text-decoration:underline}
 .info-list dt{color:var(--stone)}
 
 /* legal */
-.legal{display:grid;grid-template-columns:240px 1fr;gap:48px;align-items:start;padding:8px 0 88px}
+.legal{display:grid;grid-template-columns:240px 1fr;gap:48px;align-items:start;padding:8px 20px 88px}
 .legal>*{min-width:0}
 .toc{position:sticky;top:92px;background:#fff;border:1px solid var(--line);border-radius:12px;padding:18px;font-size:13.5px;max-height:calc(100vh - 120px);overflow:auto}
 .toc b{display:block;margin-bottom:10px;font-family:var(--head);font-size:12px;text-transform:uppercase;letter-spacing:.1em;color:var(--stone)}
