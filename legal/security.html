@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Data Security & Amazon Data Handling — Arbistra</title>
+<meta name="description" content="How Arbistra LLC protects seller data: authorization, encryption, access control, incident response and deletion.">
+<link rel="canonical" href="https://arbistra.com/legal/security.html">
+<meta property="og:title" content="Data Security & Amazon Data Handling — Arbistra">
+<meta property="og:description" content="How Arbistra LLC protects seller data: authorization, encryption, access control, incident response and deletion.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://arbistra.com/legal/security.html">
+<meta name="theme-color" content="#0b1020">
+<link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/style.css">
+</head>
+<body>
+<header class="site">
+  <div class="wrap nav">
+    <a href="../index.html" class="logo" aria-label="Arbistra"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M6.5 27.5 16 4.5l9.5 23" fill="none" stroke="#0B1B2B" stroke-width="4.4" stroke-linecap="round" stroke-linejoin="round"/><path d="M5.2 22.6 23.6 14.2" stroke="#19C37D" stroke-width="4.2" stroke-linecap="round"/></svg><span class="wordmark">arbistra</span></a>
+    <nav class="nav-links" aria-label="Main">
+      <a href="../features.html">Features</a>
+        <a href="../pricing.html">Pricing</a>
+        <a href="../support.html">Support</a>
+        <a href="../about.html">About</a>
+    </nav>
+    <div class="nav-right">
+      <a class="lang" href="../tr/legal/security.html" hreflang="tr" title="Türkçe">TR</a>
+      <a href="../pricing.html" class="btn btn-primary">Get started</a>
+      <button class="menu-btn" aria-label="Menu" aria-expanded="false" onclick="var m=document.getElementById('mnav');m.classList.toggle('open');this.setAttribute('aria-expanded',m.classList.contains('open'))">☰</button>
+    </div>
+  </div>
+  <nav class="mobile-nav" id="mnav"><a href="../features.html">Features</a><a href="../pricing.html">Pricing</a><a href="../support.html">Support</a><a href="../about.html">About</a><a href="../pricing.html">Get started →</a></nav>
+</header>
+<main>
+<section class="page-hero" style="padding-bottom:28px"><div class="wrap"><span class="eyebrow g">Legal</span><h1>Data Security &amp; Amazon Data Handling</h1></div></section>
+<div class="wrap legal">
+  <nav class="toc" aria-label="On this page"><b>On this page</b><a href="#principles">1. Our principles</a><a href="#access">2. Seller authorization</a><a href="#separation">3. Separation of seller data</a><a href="#network">4. Network and system protection</a><a href="#encryption">5. Encryption</a><a href="#identity">6. Access control and credentials</a><a href="#logs">7. Logging and monitoring</a><a href="#risk">8. Risk management</a><a href="#incidents">9. Incident response</a><a href="#deletion">10. Retention and secure deletion</a><a href="#processors">11. Service providers</a><a href="#buyer-data">12. Buyer personal information</a><a href="#customers">13. What you can do</a><a href="#report">14. Report a security problem</a></nav>
+  <article class="prose">
+    <div class="meta"><span><strong>Arbistra LLC</strong></span><span>Effective date: December 22, 2026</span><span>Version 1.1</span></div>
+    <p>This page describes how <strong>Arbistra LLC</strong> protects the information that sellers entrust to Arbistra, in particular information received from Amazon with a seller's authorization (“Amazon Information”). It supplements our <a href="privacy.html">Privacy Policy</a> and <a href="terms.html">Terms of Service</a>.</p>
+<div class="note">These controls are a condition for operating the Service: we do not connect a seller's Amazon account to a system in which they are not in place.</div>
+
+    <h2 id="principles">1. Our principles</h2>
+<ul>
+<li><strong>Authorized access only:</strong> we act only for sellers who gave permission on Amazon's own authorization page.</li>
+<li><strong>Minimum data:</strong> we request only the information needed for the features a seller uses.</li>
+<li><strong>Purpose limitation:</strong> a seller's information is used only to serve that seller.</li>
+<li><strong>Transparency:</strong> we explain what we access, why, who processes it and when it is deleted.</li>
+</ul>
+
+<h2 id="access">2. Seller authorization</h2>
+<p>A seller signs in on Amazon's website and approves the requested permissions there. We never ask for Amazon passwords, access keys or one-time codes. The authorization token we receive is encrypted. A seller can withdraw permission at any time in Seller Central.</p>
+
+<h2 id="separation">3. Separation of seller data</h2>
+<p>Each record is linked to the seller it belongs to and to its origin, so that Amazon Information can always be identified and deleted. Every seller can access only their own data. We do not share or aggregate data across sellers.</p>
+
+<h2 id="network">4. Network and system protection</h2>
+<ul>
+<li>Network firewalls and a web application firewall on internet-facing services.</li>
+<li>Intrusion detection and monitoring.</li>
+<li>Databases in a separate private network that is not reachable from the internet.</li>
+<li>Malware protection, disk encryption and automatic screen lock after no more than 15 minutes on computers used to access Amazon Information. Personal, unmanaged devices are not allowed.</li>
+</ul>
+
+<h2 id="encryption">5. Encryption</h2>
+<ul>
+<li>Data in transit is protected with TLS 1.2 or higher.</li>
+<li>Databases, backups and authorization tokens are encrypted at rest.</li>
+<li>Amazon Information is not sent by email or copied to removable media.</li>
+</ul>
+
+<h2 id="identity">6. Access control and credentials</h2>
+<ul>
+<li>Access is denied by default and granted by role, only to people who need it for their work. Shared accounts are not allowed.</li>
+<li>Multi-factor authentication is required.</li>
+<li>Passwords have at least 12 characters with upper-case and lower-case letters, numbers and special characters, expire after no more than 365 days, and cannot repeat recent passwords. Accounts lock after repeated failed sign-ins.</li>
+<li>Access rights are reviewed every quarter and removed within 24 hours when a person leaves or changes role.</li>
+<li>Keys and other secrets are stored encrypted, never in source code or public repositories, and rotated at least once a year.</li>
+<li>People with access complete data protection and security training at least once a year.</li>
+</ul>
+
+<h2 id="logs">7. Logging and monitoring</h2>
+<p>We record sign-ins, access and changes to detect suspicious activity. Logs are protected against unauthorized access, do not contain buyer personal information, and are kept for 12 months.</p>
+
+<h2 id="risk">8. Risk management</h2>
+<p>We assess security risks at least once a year and after significant changes, keep systems updated, and correct vulnerabilities according to their severity.</p>
+
+<h2 id="incidents">9. Incident response</h2>
+<p>We maintain a written incident response plan with a responsible contact, defined roles and escalation steps. It is reviewed every six months and after major system changes. If we detect an actual or suspected incident involving Amazon Information, we:</p>
+<ol>
+<li>contain the incident and protect the evidence;</li>
+<li>notify Amazon at its designated security address within 24 hours of detection;</li>
+<li>inform affected customers without undue delay, and authorities where the law requires;</li>
+<li>document the cause and the corrective actions.</li>
+</ol>
+
+<h2 id="deletion">10. Retention and secure deletion</h2>
+<p>We keep Amazon Information only as long as it is needed to provide the Service. All live copies are permanently deleted within 30 days after a seller revokes access or closes the account, after Amazon requests deletion, or when we are otherwise no longer entitled to the data. Encrypted backups are overwritten within 30 days. We follow recognized sanitization practices such as NIST SP 800-88 and confirm deletion in writing on request.</p>
+
+<h2 id="processors">11. Service providers</h2>
+<p>Amazon Information is processed only by our infrastructure provider, <strong>Hetzner Online GmbH</strong>, under a data processing agreement. The services that deliver our public website and support mailbox do not receive it. The full list is in the <a href="privacy.html#sharing">Privacy Policy</a>.</p>
+
+<h2 id="buyer-data">12. Buyer personal information</h2>
+<p>The Service does not request or store personal information about Amazon buyers. If this changes, we will first obtain Amazon's approval, apply the additional controls Amazon requires, and update this page and the Privacy Policy.</p>
+
+<h2 id="customers">13. What you can do</h2>
+<ul>
+<li>Turn on multi-factor authentication for Arbistra, Amazon and your email.</li>
+<li>Give each team member their own login and remove access when it is no longer needed.</li>
+<li>Do not send passwords or buyer personal information to our support team.</li>
+</ul>
+
+<h2 id="report">14. Report a security problem</h2>
+<p>Email <a href="mailto:arbistrallc@gmail.com">arbistrallc@gmail.com</a> with the subject “Security”. Describe the problem and the steps to reproduce it, do not access other people's data, and give us reasonable time to correct it before you publish details. We will not take legal action against people who report in good faith and follow these rules.</p>
+
+  </article>
+</div>
+
+</main>
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <div class="on-dark"><a href="../index.html" class="logo" aria-label="Arbistra"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M6.5 27.5 16 4.5l9.5 23" fill="none" stroke="#FFFFFF" stroke-width="4.4" stroke-linecap="round" stroke-linejoin="round"/><path d="M5.2 22.6 23.6 14.2" stroke="#19C37D" stroke-width="4.2" stroke-linecap="round"/></svg><span class="wordmark">arbistra</span></a></div>
+        <p class="foot-tag">See the spread.</p>
+        <p style="margin-top:8px">Listing, repricing, order management, inventory and profit reporting for Amazon sellers — in one dashboard.</p>
+        <address class="foot-company"><strong>Arbistra LLC</strong><br>30 N Gould St #55887<br>Sheridan, WY 82801, USA<br><a href="mailto:arbistrallc@gmail.com">arbistrallc@gmail.com</a></address>
+      </div>
+      <div><h4>Product</h4><a href="../features.html#listing">Product Listing</a><a href="../features.html#pricing">Automated Repricer</a><a href="../features.html#orders">Order Management</a><a href="../features.html#health">Account Health</a><a href="../features.html#reports">Profit Reports</a><a href="../pricing.html">Pricing</a></div>
+      <div><h4>Company</h4><a href="../about.html">About</a><a href="../support.html">Support & FAQ</a><a href="../support.html#contact">Contact</a><a href="../features.html#security">Security</a></div>
+      <div><h4>Legal</h4><a href="../legal/terms.html">Terms of Service</a><a href="../legal/privacy.html">Privacy Policy</a><a href="../legal/security.html">Data Security</a><a href="../legal/refund.html">Refund & Cancellation</a><a href="../legal/cookies.html">Cookie Policy</a></div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 Arbistra LLC. All rights reserved.</span>
+      <p>Arbistra is an independent software provider and is not affiliated with, endorsed or sponsored by Amazon. Amazon and all related marks are trademarks of Amazon.com, Inc. or its affiliates.</p>
+    </div>
+  </div>
+</footer>
+</body>
+</html>
